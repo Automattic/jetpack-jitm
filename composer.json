@@ -7,9 +7,9 @@
 		"php": ">=7.4",
 		"automattic/jetpack-a8c-mc-stats": "^4.1.0",
 		"automattic/jetpack-assets": "^5.0.26",
-		"automattic/jetpack-connection": "^9.23.0",
+		"automattic/jetpack-connection": "^9.23.1",
 		"automattic/jetpack-device-detection": "^4.0.1",
-		"automattic/jetpack-logo": "^4.0.3-alpha",
+		"automattic/jetpack-logo": "^4.0.3",
 		"automattic/jetpack-redirect": "^4.0.1",
 		"automattic/jetpack-status": "^7.1.4"
 	},
