@@ -6,7 +6,7 @@
 	"require": {
 		"php": ">=7.4",
 		"automattic/jetpack-a8c-mc-stats": "^4.1.0",
-		"automattic/jetpack-assets": "^5.0.26",
+		"automattic/jetpack-assets": "^5.0.27-alpha",
 		"automattic/jetpack-connection": "^9.24.0-alpha",
 		"automattic/jetpack-device-detection": "^4.0.1",
 		"automattic/jetpack-logo": "^4.0.4-alpha",
