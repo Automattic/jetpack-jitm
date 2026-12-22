@@ -1,37 +1,52 @@
 {
 	"name": "automattic/jetpack-jitm",
 	"description": "Just in time messages for Jetpack",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-a8c-mc-stats": "^4.1.0",
-		"automattic/jetpack-assets": "^5.0.27",
-		"automattic/jetpack-connection": "^9.24.0",
-		"automattic/jetpack-device-detection": "^4.0.1",
-		"automattic/jetpack-logo": "^4.0.4",
-		"automattic/jetpack-redirect": "^4.0.1",
-		"automattic/jetpack-status": "^7.1.4"
+		"automattic/jetpack-a8c-mc-stats": "^4.1.1-alpha",
+		"automattic/jetpack-assets": "^5.0.28-alpha",
+		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-device-detection": "^4.0.2-alpha",
+		"automattic/jetpack-logo": "^4.0.5-alpha",
+		"automattic/jetpack-redirect": "^4.0.2-alpha",
+		"automattic/jetpack-status": "^7.1.5-alpha"
 	},
 	"require-dev": {
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
 		"brain/monkey": "^2.6.2",
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
 	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
 		"classmap": [
 			"src/"
 		]
 	},
+	"extra": {
+		"branch-alias": {
+			"dev-trunk": "5.1.x-dev"
+		},
+		"changelogger": {
+			"link-template": "https://github.com/Automattic/jetpack-jitm/compare/v${old}...v${new}"
+		},
+		"mirror-repo": "Automattic/jetpack-jitm",
+		"textdomain": "jetpack-jitm",
+		"version-constants": {
+			"::PACKAGE_VERSION": "src/class-jitm.php"
+		}
+	},
 	"scripts": {
-		"build-production": [
-			"pnpm run build-production"
-		],
 		"build-development": [
 			"pnpm run build"
+		],
+		"build-production": [
+			"pnpm run build-production"
 		],
 		"phpunit": [
 			"phpunit-select-config phpunit.#.xml.dist --colors=always"
@@ -43,20 +58,5 @@
 			"Composer\\Config::disableProcessTimeout",
 			"pnpm run watch"
 		]
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
-	"extra": {
-		"mirror-repo": "Automattic/jetpack-jitm",
-		"textdomain": "jetpack-jitm",
-		"version-constants": {
-			"::PACKAGE_VERSION": "src/class-jitm.php"
-		},
-		"changelogger": {
-			"link-template": "https://github.com/Automattic/jetpack-jitm/compare/v${old}...v${new}"
-		},
-		"branch-alias": {
-			"dev-trunk": "5.1.x-dev"
-		}
 	}
 }
